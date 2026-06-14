@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">apputh</string>
+    <string name="CampoNombre">Ingrese su nombre</string>
+    <string name="CampoApellido">Ingrese su Apellido</string>
+    <string name="CampoEdad">Ingrese su edad</string>
+    <string name="CampoCorreo">Ingrese su correo</string>
+    <string name="CampoAgregarCliente">Agregar cliente</string>
 </resources>
